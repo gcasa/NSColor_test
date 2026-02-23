@@ -16,6 +16,16 @@
 
 - (void)applicationDidFinishLaunching:(NSNotification *)aNotification {
     // Insert code here to initialize your application
+    NSColorWell *colorWell = [[NSColorWell alloc] init];
+    NSColor *color = [NSColor colorWithCalibratedRed:1.0 green:0.0 blue:0.0 alpha:1.0];
+    [colorWell setColor: color];
+    id ad = [colorWell accessibilityValue];
+    NSLog(@"accessibilityValue = %@", ad);
+
+    color = [NSColor systemRedColor];
+    [colorWell setColor: color];
+    ad = [colorWell accessibilityValue];
+    NSLog(@"accessibilityValue = %@", ad);
 }
 
 
